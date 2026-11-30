@@ -22,6 +22,7 @@ I learn by building things myself. Most of the repos below are small, self-conta
 [kalman-numpy](https://github.com/midya8/kalman-numpy): A constant-velocity Kalman filter, RTS smoother and EM noise fit written from scratch in NumPy, with the log-likelihood checked against an exact joint-Gaussian evaluation. ([case study](projects/kalman-numpy.md))
 [dqn-numpy](https://github.com/midya8/dqn-numpy): Double DQN on CartPole trained from scratch in NumPy with hand-written backprop, solved in 389 episodes with a 500.0 greedy return; the same recipe without the target network collapses to 8. ([case study](projects/dqn-numpy.md))
 [gp-numpy](https://github.com/midya8/gp-numpy): Exact Gaussian process regression from scratch in NumPy, recovers the generating lengthscale and noise from a bad start and puts a price on a wrong one (test RMSE 0.036 fitted vs 0.494 fixed too long). ([case study](projects/gp-numpy.md))
+[hopfield-numpy](https://github.com/midya8/hopfield-numpy): Classic and modern Hopfield networks from scratch in NumPy; the classic wall lands at the textbook 0.138 load while the modern update retrieves perfectly at 100 times that, converging in 2 steps. ([case study](projects/hopfield-numpy.md))
 - [evalforge](https://github.com/midya8/evalforge): local evaluation for LLM and agent outputs, with regression gates for CI.
 - [agenttrace](https://github.com/midya8/agenttrace): validation, analysis and HTML reports for agent execution traces.
 
