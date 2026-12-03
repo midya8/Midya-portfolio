@@ -24,6 +24,7 @@ I learn by building things myself. Most of the repos below are small, self-conta
 [gp-numpy](https://github.com/midya8/gp-numpy): Exact Gaussian process regression from scratch in NumPy, recovers the generating lengthscale and noise from a bad start and puts a price on a wrong one (test RMSE 0.036 fitted vs 0.494 fixed too long). ([case study](projects/gp-numpy.md))
 [hopfield-numpy](https://github.com/midya8/hopfield-numpy): Classic and modern Hopfield networks from scratch in NumPy; the classic wall lands at the textbook 0.138 load while the modern update retrieves perfectly at 100 times that, converging in 2 steps. ([case study](projects/hopfield-numpy.md))
 - [hmm-numpy](https://github.com/midya8/hmm-numpy): Hidden Markov models from scratch in NumPy, log-space forward-backward through Baum-Welch; the fitted model matches the truth on held-out likelihood while the parameters stay genuinely unrecoverable, with the restart spread to show for it. ([case study](projects/hmm-numpy.md))
+- [gmm-numpy](https://github.com/midya8/gmm-numpy): Gaussian mixture models from scratch in NumPy with EM and k-means++ starts; measured the init choice honestly (6 of 20 random starts within 1 nat of best vs 20 of 20 with k-means++), plus BIC picking the true k. ([case study](projects/gmm-numpy.md))
 - [evalforge](https://github.com/midya8/evalforge): local evaluation for LLM and agent outputs, with regression gates for CI.
 - [agenttrace](https://github.com/midya8/agenttrace): validation, analysis and HTML reports for agent execution traces.
 
